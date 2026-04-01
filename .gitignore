@@ -1,0 +1,13 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Dev tools
+.gemini/
+.agent/
+.agents/
+.cortex/
+node_modules/
+dist/
+build/
+.env
